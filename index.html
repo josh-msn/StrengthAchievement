@@ -103,9 +103,50 @@
             background-clip: text;
             -webkit-background-clip: text;
             text-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
-            margin-bottom: 20px;
+            margin-bottom: 10px;
             animation: shimmer 3s ease-in-out infinite;
             background-size: 200% 200%;
+        }
+
+        /* Athleten Name */
+        .athlete-name {
+            font-size: 2.2em;
+            font-weight: bold;
+            color: #fff;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            margin: 10px 0 30px 0;
+            text-shadow: 
+                0 0 20px rgba(255, 215, 0, 0.8),
+                0 0 40px rgba(255, 215, 0, 0.5),
+                2px 2px 4px rgba(0, 0, 0, 0.5);
+            animation: nameGlow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes nameGlow {
+            from {
+                text-shadow: 
+                    0 0 20px rgba(255, 215, 0, 0.8),
+                    0 0 40px rgba(255, 215, 0, 0.5),
+                    2px 2px 4px rgba(0, 0, 0, 0.5);
+            }
+            to {
+                text-shadow: 
+                    0 0 30px rgba(255, 215, 0, 1),
+                    0 0 50px rgba(255, 215, 0, 0.7),
+                    2px 2px 4px rgba(0, 0, 0, 0.5);
+                letter-spacing: 6px;
+            }
+        }
+
+        /* Established Date */
+        .established {
+            font-size: 1em;
+            color: #ffd700;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+            opacity: 0.8;
+            font-weight: bold;
         }
 
         @keyframes shimmer {
@@ -224,7 +265,7 @@
         /* Sterne */
         .stars {
             position: absolute;
-            top: 20%;
+            top: 15%;
             left: 50%;
             transform: translateX(-50%);
             font-size: 2em;
@@ -379,6 +420,9 @@
         </div>
 
         <h1 class="title">DEADLIFT CHAMPION</h1>
+        
+        <h2 class="athlete-name">Felix Gellert</h2>
+        <div class="established">⚡ EST. 2025 ⚡</div>
         
         <div class="weight-display">200 KG</div>
         
